@@ -1,3 +1,8 @@
+/*
+My Portfolio
+https://akash2297.github.io/PortfolioV0.1/
+*/
+
 #include <GL/glew.h>
 #include <GLFW/glfw3.h>
 #include <iostream>
@@ -37,7 +42,7 @@ int main()
 	const int windowWidth = 1200;
 	const int windowHeight = 720;
 
-	GLFWwindow* window = glfwCreateWindow(windowWidth, windowHeight, "ASSIGNMENT WINDOW", nullptr, nullptr);
+	GLFWwindow* window = glfwCreateWindow(windowWidth, windowHeight, "Mini Render Lab", nullptr, nullptr);
 
 	if (window == nullptr)
 	{
@@ -158,25 +163,25 @@ int main()
 			squareTransform.rotation += deltaTime;
 
 			// keyboard input
-			if (input.IsKeyPreesed(GLFW_KEY_W))
+			if (input.IsKeyPreesed(GLFW_KEY_W) || input.IsKeyPreesed(GLFW_KEY_UP))
 			{
 				diamondTransform.y += 0.0001f;
 			}
-			if (input.IsKeyPreesed(GLFW_KEY_A))
+			if (input.IsKeyPreesed(GLFW_KEY_A) || input.IsKeyPreesed(GLFW_KEY_LEFT))
 			{
 				diamondTransform.x -= 0.0001f;
 			}
-			if (input.IsKeyPreesed(GLFW_KEY_S))
+			if (input.IsKeyPreesed(GLFW_KEY_S) || input.IsKeyPreesed(GLFW_KEY_DOWN))
 			{
 				diamondTransform.y -= 0.0001f;
 			}
-			if (input.IsKeyPreesed(GLFW_KEY_D))
+			if (input.IsKeyPreesed(GLFW_KEY_D) || input.IsKeyPreesed(GLFW_KEY_RIGHT))
 			{
 				diamondTransform.x += 0.0001f;
 			}
 
 			// clear screen
-			glClearColor(0.3f, 0.3f, 0.3f, 1.0f);
+			glClearColor(0.192f, 0.302f, 0.475f, 1.0f);
 			glClear(GL_COLOR_BUFFER_BIT);
 
 			// bind shader
@@ -190,7 +195,7 @@ int main()
 
 			// draw blue wireframe pentagon
 			glPolygonMode(GL_FRONT_AND_BACK, GL_LINE);
-			DrawObject(shader, pentagon, pentagonTransform, 0.0f, 0.5f, 1.0f);
+			DrawObject(shader, pentagon, pentagonTransform, 1.0f, 0.647f, 0.0f);
 			glPolygonMode(GL_FRONT_AND_BACK, GL_FILL);
 
 			// draw rotating yellow square

@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "D:/Game Engine Development/Assignment-1-OpenGL-Foundations-Challenge/out/build/x64-debug/CMakeFiles/GameDevelopmentProject.dir/embed.manifest"

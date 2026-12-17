@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Game Engine Development/Assignment-1-OpenGL-Foundations-Challenge/out/build/x64-debug/cmake_install.cmake",
+		"D:/Game Engine Development/Assignment-1-OpenGL-Foundations-Challenge/out/build/x64-debug/glfw_build/cmake_install.cmake",
+		"D:/Game Engine Development/Assignment-1-OpenGL-Foundations-Challenge/out/build/x64-debug/glfw_build/src/cmake_install.cmake",
+		"D:/Game Engine Development/Assignment-1-OpenGL-Foundations-Challenge/out/build/x64-debug/glfw_build/docs/cmake_install.cmake",
+		"D:/Game Engine Development/Assignment-1-OpenGL-Foundations-Challenge/out/build/x64-debug/glew_build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
